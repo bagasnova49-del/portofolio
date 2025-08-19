@@ -1,0 +1,64 @@
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(48, 48, 48);
+}
+
+.tentang{
+    background-color: rgb(251, 249, 253);
+    color: rgb(12, 12, 11);
+}
+
+.hubungi{
+    background-color: rgb(244, 245, 242);
+    color: #2c2a2a;
+}
+    
+.selamat{
+    background-color: rgb(241, 236, 233);
+    color: #111010;
+}
+h1{
+    color: rgb(249, 253, 9);
+   
+}
+h2{
+    color: #f8e10d;
+    
+}
+
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: column-reverse;
+    justify-content: center;
+}
+
+header img {
+    border-radius: 50%;
+}
+
+main {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul li a{
+    color: #f51111;
+    font-size:20px ;
+}
+
+nav {
+    text-align:center ;
+}
+
+nav li {
+    text-align: center;
+
+}
